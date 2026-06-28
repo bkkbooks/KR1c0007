@@ -1,0 +1,46 @@
+canonical_identifier: bkk:krp/KR1c0007/WYG/v1
+canonical_location: https://kanripo.org/bkk/KR1c0007/WYG/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 毛詩指說
+  date: '2015-08-24 22:04:22.017007'
+  source:
+    repository: kanripo
+    path: KR1c0007
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR1c0007_000-WYG.yaml, hash: 'sha256:fb9f0942179a931c8bc8fd6e0d7ead2c515941fd38b6304c9b162810532ffbf0'}
+  - {seq: 1, filename: KR1c0007_001-WYG.yaml, hash: 'sha256:fb4e2a5127bb815f7713b52072537cad1f2f42bec0225502bdb45e85fb52d614'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR1c0007_000-WYG.markers.yaml, hash: 'sha256:b4404d44919544614df7b60307ab40210f1cc77e169afa6790b525a3514ca3cd'}
+  - {seq: 1, role: markers, filename: assets/KR1c0007_001-WYG.markers.yaml, hash: 'sha256:49d37fc983eea5d3c7375ab3047c820eb8d6a992c01983eb8c4411b51fdc24e6'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR1c0007_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 379
+  label: juan 000
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR1c0007_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 5693
+  label: juan 001
+  type: section
+  level: 1
+hash: sha256:4b06b490a3c74d0534829ca991769fe9faf24b97ee0948d808984adbe6dff074
