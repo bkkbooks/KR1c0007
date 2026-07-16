@@ -23,8 +23,8 @@ assets:
   - {seq: 0, filename: KR1c0007_000.yaml, hash: 'sha256:010d1d5b177680870b6f26d1946d5b5896510aa2f1038aaf9e84589097e3ebee'}
   - {seq: 1, filename: KR1c0007_001.yaml, hash: 'sha256:46606d4ed666c5ce1f0d05d1ed941d43f5633d0a18fdddbf07dcd5a854bff0cd'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR1c0007_000.markers.yaml, hash: 'sha256:9cad5f491a09353a26947d0066ba5b879ce2139c3542f546bc37fae60901f064'}
-  - {seq: 1, role: markers, filename: assets/KR1c0007_001.markers.yaml, hash: 'sha256:20bf6ba0c1ec4c4b3818c8cad9f26c8887df72d0bb5089e4a19be5ae822244a7'}
+  - {seq: 0, role: markers, filename: assets/KR1c0007_000.markers.yaml, hash: 'sha256:7cb501e6860ed68b2cf8639c33c36f833bed3522f0d8dbab165942268766fd1d'}
+  - {seq: 1, role: markers, filename: assets/KR1c0007_001.markers.yaml, hash: 'sha256:00cd5cea4433845aae48c3acaaee5b16de4ae278b202e62ae37baa2888408704'}
 table_of_contents:
 - ref:
     seq: 0
@@ -46,7 +46,7 @@ table_of_contents:
   label: 毛詩指說
   type: section
   level: 1
-hash: sha256:09a7f3714699f616bebd911210baffea9c709cd418ad0cdf670cac2df4a05764
+hash: sha256:f9209005224433d08c5f4f126fdff79235b16349d06b48b8712312cd12073a6a
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
